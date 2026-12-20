@@ -1,0 +1,83 @@
+[
+  {
+    "id": "EQ-01",
+    "query": "找带隙 1.0-1.5 eV、含锂的立方晶系材料",
+    "expected_elements": ["Li"],
+    "expected_band_gap_min": 1.0,
+    "expected_band_gap_max": 1.5,
+    "expected_crystal_system": "Cubic",
+    "notes": "Primary smoke-test query covering Chinese element name, band-gap range, and crystal system."
+  },
+  {
+    "id": "EQ-02",
+    "query": "Find cubic materials containing Li with band gap 1.0~1.5eV",
+    "expected_elements": ["Li"],
+    "expected_band_gap_min": 1.0,
+    "expected_band_gap_max": 1.5,
+    "expected_crystal_system": "Cubic",
+    "notes": "English phrasing of the same Li/Cubic/band-gap request."
+  },
+  {
+    "id": "EQ-03",
+    "query": "带隙大于 1.5 的含铁正交晶系材料",
+    "expected_elements": ["Fe"],
+    "expected_band_gap_min": 1.5,
+    "expected_band_gap_max": null,
+    "expected_crystal_system": "Orthorhombic",
+    "notes": "Open-ended minimum band gap plus Chinese crystal-system keyword."
+  },
+  {
+    "id": "EQ-04",
+    "query": "带隙小于 2.0 eV 的六方晶系材料，前5条",
+    "expected_elements": [],
+    "expected_band_gap_min": null,
+    "expected_band_gap_max": 2.0,
+    "expected_crystal_system": "Hexagonal",
+    "notes": "Maximum band gap and explicit limit extraction."
+  },
+  {
+    "id": "EQ-05",
+    "query": "tetragonal TiO2 materials with band gap 1.0到2.5 eV",
+    "expected_elements": ["Ti", "O"],
+    "expected_band_gap_min": 1.0,
+    "expected_band_gap_max": 2.5,
+    "expected_crystal_system": "Tetragonal",
+    "notes": "Formula-like token and mixed Chinese/English range wording."
+  },
+  {
+    "id": "EQ-06",
+    "query": "含钴和氧的三方晶系材料",
+    "expected_elements": ["Co", "O"],
+    "expected_band_gap_min": null,
+    "expected_band_gap_max": null,
+    "expected_crystal_system": "Trigonal",
+    "notes": "Multiple Chinese element names without a band-gap constraint."
+  },
+  {
+    "id": "EQ-07",
+    "query": "monoclinic materials containing Zr, limit 20",
+    "expected_elements": ["Zr"],
+    "expected_band_gap_min": null,
+    "expected_band_gap_max": null,
+    "expected_crystal_system": "Monoclinic",
+    "notes": "English crystal system and limit keyword."
+  },
+  {
+    "id": "EQ-08",
+    "query": "三斜晶系、含铜的材料",
+    "expected_elements": ["Cu"],
+    "expected_band_gap_min": null,
+    "expected_band_gap_max": null,
+    "expected_crystal_system": "Triclinic",
+    "notes": "Triclinic coverage for the seventh crystal system."
+  },
+  {
+    "id": "EQ-09",
+    "query": "查找含硅和氧、带隙 0.5-1.0 eV 的材料",
+    "expected_elements": ["Si", "O"],
+    "expected_band_gap_min": 0.5,
+    "expected_band_gap_max": 1.0,
+    "expected_crystal_system": null,
+    "notes": "Element pair plus band-gap window and no crystal-system filter."
+  }
+]

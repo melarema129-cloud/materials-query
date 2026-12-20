@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-ef-accent="signal" data-ef-paper="standard" data-ef-cut="standard" data-ef-ground="contour" data-ef-density="standard" data-ef-motion="standard">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>材料查询 QUERY_SYS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Saira:wdth,wght@50..125,100..900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/app.css" />
+</head>
+<body>
+  <div class="ef-bg" aria-hidden="true">
+    <div class="ef-contour"></div>
+    <div class="ef-watermark ef-watermark-a">MAT_DB_04</div>
+    <div class="ef-watermark ef-watermark-b">01 QUERY_SYS</div>
+  </div>
+
+  <div class="ef-shell">
+    <div class="ef-frame">
+      <span class="ef-crop tl">+</span>
+      <span class="ef-crop tr">+</span>
+      <span class="ef-crop bl">+</span>
+      <span class="ef-crop br">+</span>
+
+      <div class="ef-tri" aria-hidden="true"><i></i><i></i><i></i></div>
+
+      <header class="ef-top">
+        <div class="ef-brand">
+          <h1>材料查询 <span>QUERY_SYS</span></h1>
+          <p class="ef-kicker">// ROOT SEQUENCE // EXTRACT_MODE // BUILD <span id="buildDate">2026.12.20</span></p>
+          <div class="ef-status" id="sysStatus"><span class="dot"></span><span class="label">STANDBY</span></div>
+        </div>
+        <div class="ef-search">
+          <label class="ef-kicker" for="queryInput">// QUERY INPUT</label>
+          <div class="ef-search-row">
+            <input id="queryInput" type="text" autocomplete="off"
+              placeholder="例如：找带隙 1.0-1.5 eV、含锂的立方晶系材料"
+              value="找带隙 1.0-1.5 eV、含锂的立方晶系材料" />
+            <button type="button" class="ef-btn ef-btn-primary" id="btnSearch">搜索 EXECUTE</button>
+          </div>
+          <div class="ef-search-meta">
+            <span class="ef-field" id="keywordField">KEYWORD: —</span>
+            <button type="button" class="ef-link" id="btnReset">[ RESET / 清除 ]</button>
+          </div>
+          <div class="ef-scanline" id="scanline" aria-hidden="true"></div>
+        </div>
+      </header>
+
+      <section class="ef-presets" id="presets">
+        <div class="ef-kicker">// PRESETS │ 示例查询</div>
+        <div class="ef-chips" id="presetChips"></div>
+      </section>
+
+      <section class="ef-banner" id="banner" hidden>
+        <span class="flag" aria-hidden="true"></span>
+        <div>
+          <div class="ef-kicker">// NOTICE</div>
+          <div id="bannerBody"></div>
+        </div>
+      </section>
+
+      <section class="ef-summary" id="summaryBlock" hidden>
+        <div class="ef-kicker">// SUMMARY</div>
+        <p id="summaryText"></p>
+      </section>
+
+      <section class="ef-kpi-row" id="kpiRow" hidden>
+        <article class="ef-kpi" data-stagger="1">
+          <div class="meta"><span>01 // MATCHES_COUNT</span><span class="coord" id="coord1">X:— Y:—</span></div>
+          <div class="value"><span class="num" data-roll="matches">0</span><small>条符合条件材料 REGISTERED ITEMS</small></div>
+          <div class="ef-progress"><i id="matchFill" style="--p:0"></i></div>
+        </article>
+        <article class="ef-kpi" data-stagger="2">
+          <div class="meta"><span>02 // MEAN_BANDGAP</span><span class="coord" id="coord2">X:— Y:—</span></div>
+          <div class="value"><span class="num" data-roll="mean">0.00</span><small> eV</small><div class="sub">平均带隙 // TARGET_MEDIAN</div></div>
+        </article>
+        <article class="ef-kpi" data-stagger="3">
+          <div class="meta"><span>03 // OPTIMAL_STABILITY</span><span class="coord" id="coord3">X:— Y:—</span></div>
+          <div class="value"><span class="num formula" data-roll="formula">—</span><span class="ef-badge" id="stableBadge" hidden></span><div class="sub">最稳定材料 // STABLE_REF</div></div>
+        </article>
+      </section>
+
+      <section class="ef-workspace" id="workspace" hidden>
+        <div class="ef-panel" id="panelChart">
+          <div class="ef-panel-head">
+            <div>
+              <div class="ef-kicker">BANDGAP DISTRIBUTION // 带隙分布 (eV)</div>
+            </div>
+            <div class="ef-toggle" id="chartToggle" role="group" aria-label="chart mode">
+              <button type="button" class="is-active" data-mode="bars">[ 分布 ]</button>
+              <button type="button" data-mode="trend">[ 趋势 ]</button>
+            </div>
+          </div>
+          <div class="ef-chart" id="bandgapChart"></div>
+          <div class="ef-filter-pill" id="filterPill" hidden>FILTER ACTIVE: <span id="filterRange">—</span></div>
+        </div>
+
+        <div class="ef-panel" id="panelTable">
+          <div class="ef-panel-head">
+            <div>
+              <div class="ef-kicker">MATERIAL RECORDS // 材料数据列表 <span id="recordRange">[00-00]</span></div>
+              <div class="ef-cn">材料数据列表</div>
+            </div>
+            <span class="ef-tag" id="filterTag" hidden>[FILTERED]</span>
+          </div>
+          <div class="ef-table-wrap">
+            <table class="ef-table" id="recordsTable">
+              <thead>
+                <tr>
+                  <th>01 材料 MAT</th>
+                  <th>02 晶系 CRY</th>
+                  <th>03 带隙 GAP (eV)</th>
+                  <th>04 形成能 FORM (eV/atom)</th>
+                  <th>05 密度 DEN</th>
+                </tr>
+              </thead>
+              <tbody id="recordsBody"></tbody>
+            </table>
+          </div>
+          <div class="ef-exports">
+            <button type="button" class="ef-btn ef-btn-cut" id="btnCsv">导出 CSV</button>
+            <button type="button" class="ef-btn ef-btn-cut" id="btnJson">导出 JSON</button>
+          </div>
+        </div>
+
+        <div class="ef-panel" id="panelAnalytic">
+          <div class="ef-panel-head">
+            <div>
+              <div class="ef-kicker">04 // ANALYTICAL VIEW // 选定材料多维解析</div>
+              <div class="ef-cn">选定材料多维解析</div>
+            </div>
+            <span class="ef-tag" id="lockTag" hidden>[SELECTED_LOCK]</span>
+          </div>
+          <div class="ef-selected" id="selectedLabel">SELECTED: —</div>
+          <div class="ef-analytic-stage" id="analyticStage"></div>
+          <div class="ef-capsules" id="viewCapsules">
+            <button type="button" class="ef-capsule is-active" data-view="lattice">[ 01 / 晶格视图 ]</button>
+            <button type="button" class="ef-capsule" data-view="formation">[ 02 / 形成能对比 ]</button>
+            <button type="button" class="ef-capsule" data-view="bandgap">[ 03 / 带隙状态 ]</button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ef-telemetry" id="telemetry">
+        BAR 001 // STATUS_NORMAL // MAT-QUERY-SYSTEM v2.4 // SOURCE: STANDBY // LATENCY: 0ms // RECORDS: 0 // 01 / 02 / 03 / 04
+      </footer>
+    </div>
+  </div>
+
+  <div class="ef-fallback-opt">
+    <label><input type="checkbox" id="allowFallback" /> 失败时回退离线缓存</label>
+  </div>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

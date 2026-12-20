@@ -1,0 +1,263 @@
+[
+  {
+    "material_id": "mp-1153",
+    "formula": "Li2S",
+    "band_gap": 1.20,
+    "crystal_system": "Cubic",
+    "formation_energy_per_atom": -1.512,
+    "density": 1.66,
+    "elements": ["Li", "S"]
+  },
+  {
+    "material_id": "mp-2286",
+    "formula": "Li2Se",
+    "band_gap": 1.30,
+    "crystal_system": "Cubic",
+    "formation_energy_per_atom": -1.401,
+    "density": 2.95,
+    "elements": ["Li", "Se"]
+  },
+  {
+    "material_id": "mp-2530",
+    "formula": "Li2Te",
+    "band_gap": 1.15,
+    "crystal_system": "Cubic",
+    "formation_energy_per_atom": -1.198,
+    "density": 3.39,
+    "elements": ["Li", "Te"]
+  },
+  {
+    "material_id": "mp-10182",
+    "formula": "LiZnN",
+    "band_gap": 1.40,
+    "crystal_system": "Cubic",
+    "formation_energy_per_atom": -0.876,
+    "density": 4.61,
+    "elements": ["Li", "Zn", "N"]
+  },
+  {
+    "material_id": "mp-23219",
+    "formula": "LiMgN",
+    "band_gap": 1.25,
+    "crystal_system": "Cubic",
+    "formation_energy_per_atom": -1.087,
+    "density": 2.41,
+    "elements": ["Li", "Mg", "N"]
+  },
+  {
+    "material_id": "mp-23220",
+    "formula": "Li3Bi",
+    "band_gap": 1.05,
+    "crystal_system": "Cubic",
+    "formation_energy_per_atom": -0.654,
+    "density": 5.03,
+    "elements": ["Li", "Bi"]
+  },
+  {
+    "material_id": "mp-1138",
+    "formula": "LiF",
+    "band_gap": 8.90,
+    "crystal_system": "Cubic",
+    "formation_energy_per_atom": -3.055,
+    "density": 2.64,
+    "elements": ["Li", "F"]
+  },
+  {
+    "material_id": "mp-1960",
+    "formula": "Li2O",
+    "band_gap": 5.40,
+    "crystal_system": "Cubic",
+    "formation_energy_per_atom": -2.326,
+    "density": 2.01,
+    "elements": ["Li", "O"]
+  },
+  {
+    "material_id": "mp-149",
+    "formula": "Si",
+    "band_gap": 0.61,
+    "crystal_system": "Cubic",
+    "formation_energy_per_atom": 0.000,
+    "density": 2.33,
+    "elements": ["Si"]
+  },
+  {
+    "material_id": "mp-2534",
+    "formula": "GaAs",
+    "band_gap": 0.19,
+    "crystal_system": "Cubic",
+    "formation_energy_per_atom": -0.516,
+    "density": 5.32,
+    "elements": ["Ga", "As"]
+  },
+  {
+    "material_id": "mp-22862",
+    "formula": "NaCl",
+    "band_gap": 5.00,
+    "crystal_system": "Cubic",
+    "formation_energy_per_atom": -1.780,
+    "density": 2.16,
+    "elements": ["Na", "Cl"]
+  },
+  {
+    "material_id": "mp-1265",
+    "formula": "MgO",
+    "band_gap": 4.45,
+    "crystal_system": "Cubic",
+    "formation_energy_per_atom": -2.981,
+    "density": 3.58,
+    "elements": ["Mg", "O"]
+  },
+  {
+    "material_id": "mp-390",
+    "formula": "TiO2",
+    "band_gap": 2.05,
+    "crystal_system": "Tetragonal",
+    "formation_energy_per_atom": -3.246,
+    "density": 3.89,
+    "elements": ["Ti", "O"]
+  },
+  {
+    "material_id": "mp-856",
+    "formula": "SnO2",
+    "band_gap": 0.66,
+    "crystal_system": "Tetragonal",
+    "formation_energy_per_atom": -2.045,
+    "density": 6.95,
+    "elements": ["Sn", "O"]
+  },
+  {
+    "material_id": "mp-8001",
+    "formula": "LiAlO2",
+    "band_gap": 4.50,
+    "crystal_system": "Tetragonal",
+    "formation_energy_per_atom": -2.890,
+    "density": 2.61,
+    "elements": ["Li", "Al", "O"]
+  },
+  {
+    "material_id": "mp-19017",
+    "formula": "LiFePO4",
+    "band_gap": 3.70,
+    "crystal_system": "Orthorhombic",
+    "formation_energy_per_atom": -2.045,
+    "density": 3.60,
+    "elements": ["Li", "Fe", "P", "O"]
+  },
+  {
+    "material_id": "mp-13725",
+    "formula": "Li3PO4",
+    "band_gap": 5.10,
+    "crystal_system": "Orthorhombic",
+    "formation_energy_per_atom": -2.612,
+    "density": 2.48,
+    "elements": ["Li", "P", "O"]
+  },
+  {
+    "material_id": "mp-2657",
+    "formula": "TiO2",
+    "band_gap": 1.78,
+    "crystal_system": "Orthorhombic",
+    "formation_energy_per_atom": -3.210,
+    "density": 4.13,
+    "elements": ["Ti", "O"]
+  },
+  {
+    "material_id": "mp-2133",
+    "formula": "ZnO",
+    "band_gap": 0.73,
+    "crystal_system": "Hexagonal",
+    "formation_energy_per_atom": -1.553,
+    "density": 5.61,
+    "elements": ["Zn", "O"]
+  },
+  {
+    "material_id": "mp-804",
+    "formula": "GaN",
+    "band_gap": 1.74,
+    "crystal_system": "Hexagonal",
+    "formation_energy_per_atom": -0.548,
+    "density": 6.10,
+    "elements": ["Ga", "N"]
+  },
+  {
+    "material_id": "mp-2251",
+    "formula": "Li3N",
+    "band_gap": 1.10,
+    "crystal_system": "Hexagonal",
+    "formation_energy_per_atom": -0.512,
+    "density": 1.27,
+    "elements": ["Li", "N"]
+  },
+  {
+    "material_id": "mp-48",
+    "formula": "C",
+    "band_gap": 0.00,
+    "crystal_system": "Hexagonal",
+    "formation_energy_per_atom": 0.000,
+    "density": 2.27,
+    "elements": ["C"]
+  },
+  {
+    "material_id": "mp-1143",
+    "formula": "Al2O3",
+    "band_gap": 5.85,
+    "crystal_system": "Trigonal",
+    "formation_energy_per_atom": -3.280,
+    "density": 3.99,
+    "elements": ["Al", "O"]
+  },
+  {
+    "material_id": "mp-22526",
+    "formula": "LiCoO2",
+    "band_gap": 1.05,
+    "crystal_system": "Trigonal",
+    "formation_energy_per_atom": -1.678,
+    "density": 4.95,
+    "elements": ["Li", "Co", "O"]
+  },
+  {
+    "material_id": "mp-3731",
+    "formula": "LiNbO3",
+    "band_gap": 3.40,
+    "crystal_system": "Trigonal",
+    "formation_energy_per_atom": -2.210,
+    "density": 4.64,
+    "elements": ["Li", "Nb", "O"]
+  },
+  {
+    "material_id": "mp-3054",
+    "formula": "Li2CO3",
+    "band_gap": 4.95,
+    "crystal_system": "Monoclinic",
+    "formation_energy_per_atom": -2.401,
+    "density": 2.11,
+    "elements": ["Li", "C", "O"]
+  },
+  {
+    "material_id": "mp-2858",
+    "formula": "ZrO2",
+    "band_gap": 3.45,
+    "crystal_system": "Monoclinic",
+    "formation_energy_per_atom": -3.512,
+    "density": 5.68,
+    "elements": ["Zr", "O"]
+  },
+  {
+    "material_id": "mp-361",
+    "formula": "CuSO4",
+    "band_gap": 2.20,
+    "crystal_system": "Triclinic",
+    "formation_energy_per_atom": -1.734,
+    "density": 3.60,
+    "elements": ["Cu", "S", "O"]
+  },
+  {
+    "material_id": "mp-646",
+    "formula": "Al2SiO5",
+    "band_gap": 4.10,
+    "crystal_system": "Triclinic",
+    "formation_energy_per_atom": -3.105,
+    "density": 3.67,
+    "elements": ["Al", "Si", "O"]
+  }
+]
