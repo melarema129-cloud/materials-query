@@ -95,3 +95,17 @@ tests/          pytest suite
 - 有 API key 且请求失败时，默认返回空结果；只有打开 `allow_fallback_on_error` 才会改用离线缓存。
 - `data/fallback_sample.json` 是演示用样本，部分带隙为便于离线演示而整理，不应当作权威实验值。
 - 每个阶段（`parser`、`mp_client`、`summarizer`）都会输出一行结构化 JSON 日志，且不会记录 API key。
+
+## Evaluation
+
+评测集：data/eval_queries.json（20 条，中英各半，覆盖 3 类过滤条件组合）。
+
+| 指标 | 结果 |
+|---|---|
+| 条件解析正确率 | **20 / 20** |
+| 端到端成功率 | **20 / 20** |
+
+- **条件解析正确率** = LLM 解析出的参数与人工标注的期望值完全一致
+- **端到端成功** = 解析正确，且 Materials Project API 返回了非空结果
+
+运行：python run_eval.py，结果写到 data/eval_report.md。

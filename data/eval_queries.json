@@ -2,7 +2,9 @@
   {
     "id": "EQ-01",
     "query": "找带隙 1.0-1.5 eV、含锂的立方晶系材料",
-    "expected_elements": ["Li"],
+    "expected_elements": [
+      "Li"
+    ],
     "expected_band_gap_min": 1.0,
     "expected_band_gap_max": 1.5,
     "expected_crystal_system": "Cubic",
@@ -11,7 +13,9 @@
   {
     "id": "EQ-02",
     "query": "Find cubic materials containing Li with band gap 1.0~1.5eV",
-    "expected_elements": ["Li"],
+    "expected_elements": [
+      "Li"
+    ],
     "expected_band_gap_min": 1.0,
     "expected_band_gap_max": 1.5,
     "expected_crystal_system": "Cubic",
@@ -20,7 +24,9 @@
   {
     "id": "EQ-03",
     "query": "带隙大于 1.5 的含铁正交晶系材料",
-    "expected_elements": ["Fe"],
+    "expected_elements": [
+      "Fe"
+    ],
     "expected_band_gap_min": 1.5,
     "expected_band_gap_max": null,
     "expected_crystal_system": "Orthorhombic",
@@ -38,7 +44,10 @@
   {
     "id": "EQ-05",
     "query": "tetragonal TiO2 materials with band gap 1.0到2.5 eV",
-    "expected_elements": ["Ti", "O"],
+    "expected_elements": [
+      "Ti",
+      "O"
+    ],
     "expected_band_gap_min": 1.0,
     "expected_band_gap_max": 2.5,
     "expected_crystal_system": "Tetragonal",
@@ -47,7 +56,10 @@
   {
     "id": "EQ-06",
     "query": "含钴和氧的三方晶系材料",
-    "expected_elements": ["Co", "O"],
+    "expected_elements": [
+      "Co",
+      "O"
+    ],
     "expected_band_gap_min": null,
     "expected_band_gap_max": null,
     "expected_crystal_system": "Trigonal",
@@ -56,7 +68,9 @@
   {
     "id": "EQ-07",
     "query": "monoclinic materials containing Zr, limit 20",
-    "expected_elements": ["Zr"],
+    "expected_elements": [
+      "Zr"
+    ],
     "expected_band_gap_min": null,
     "expected_band_gap_max": null,
     "expected_crystal_system": "Monoclinic",
@@ -65,7 +79,9 @@
   {
     "id": "EQ-08",
     "query": "三斜晶系、含铜的材料",
-    "expected_elements": ["Cu"],
+    "expected_elements": [
+      "Cu"
+    ],
     "expected_band_gap_min": null,
     "expected_band_gap_max": null,
     "expected_crystal_system": "Triclinic",
@@ -74,10 +90,134 @@
   {
     "id": "EQ-09",
     "query": "查找含硅和氧、带隙 0.5-1.0 eV 的材料",
-    "expected_elements": ["Si", "O"],
+    "expected_elements": [
+      "Si",
+      "O"
+    ],
     "expected_band_gap_min": 0.5,
     "expected_band_gap_max": 1.0,
     "expected_crystal_system": null,
     "notes": "Element pair plus band-gap window and no crystal-system filter."
+  },
+  {
+    "id": "EQ-10",
+    "query": "找出带隙在 0.8 到 1.2 eV 之间、含锌的正交晶系材料",
+    "expected_elements": [
+      "Zn"
+    ],
+    "expected_band_gap_min": 0.8,
+    "expected_band_gap_max": 1.2,
+    "expected_crystal_system": "Orthorhombic",
+    "notes": "extended eval"
+  },
+  {
+    "id": "EQ-11",
+    "query": "Find triclinic materials containing Fe with band gap below 2.5 eV",
+    "expected_elements": [
+      "Fe"
+    ],
+    "expected_band_gap_min": null,
+    "expected_band_gap_max": 2.5,
+    "expected_crystal_system": "Triclinic",
+    "notes": "extended eval"
+  },
+  {
+    "id": "EQ-12",
+    "query": "含钠和氯的立方晶系材料，前 3 条",
+    "expected_elements": [
+      "Na",
+      "Cl"
+    ],
+    "expected_band_gap_min": null,
+    "expected_band_gap_max": null,
+    "expected_crystal_system": "Cubic",
+    "notes": "extended eval"
+  },
+  {
+    "id": "EQ-13",
+    "query": "带隙大于 2 eV 的六方晶系材料",
+    "expected_elements": [],
+    "expected_band_gap_min": 2.0,
+    "expected_band_gap_max": null,
+    "expected_crystal_system": "Hexagonal",
+    "notes": "extended eval"
+  },
+  {
+    "id": "EQ-14",
+    "query": "用英语写：hexagonal materials containing Mg and O",
+    "expected_elements": [
+      "Mg",
+      "O"
+    ],
+    "expected_band_gap_min": null,
+    "expected_band_gap_max": null,
+    "expected_crystal_system": "Hexagonal",
+    "notes": "extended eval"
+  },
+  {
+    "id": "EQ-15",
+    "query": "找带隙小于 1.0 eV 的四方晶系材料",
+    "expected_elements": [],
+    "expected_band_gap_min": null,
+    "expected_band_gap_max": 1.0,
+    "expected_crystal_system": "Tetragonal",
+    "notes": "extended eval"
+  },
+  {
+    "id": "EQ-16",
+    "query": "Find monoclinic materials containing Ti with band gap between 1.5 and 3.0 eV",
+    "expected_elements": [
+      "Ti"
+    ],
+    "expected_band_gap_min": 1.5,
+    "expected_band_gap_max": 3.0,
+    "expected_crystal_system": "Monoclinic",
+    "notes": "extended eval"
+  },
+  {
+    "id": "EQ-17",
+    "query": "含铝、硅和氧的六方晶系材料",
+    "expected_elements": [
+      "Al",
+      "Si",
+      "O"
+    ],
+    "expected_band_gap_min": null,
+    "expected_band_gap_max": null,
+    "expected_crystal_system": "Hexagonal",
+    "notes": "extended eval"
+  },
+  {
+    "id": "EQ-18",
+    "query": "三斜晶系中含镁的材料",
+    "expected_elements": [
+      "Mg"
+    ],
+    "expected_band_gap_min": null,
+    "expected_band_gap_max": null,
+    "expected_crystal_system": "Triclinic",
+    "notes": "extended eval"
+  },
+  {
+    "id": "EQ-19",
+    "query": "带隙 0.5-2.0 eV 的三方晶系含铁材料",
+    "expected_elements": [
+      "Fe"
+    ],
+    "expected_band_gap_min": 0.5,
+    "expected_band_gap_max": 2.0,
+    "expected_crystal_system": "Trigonal",
+    "notes": "extended eval"
+  },
+  {
+    "id": "EQ-20",
+    "query": "cubic materials containing Cu, limit 8",
+    "expected_elements": [
+      "Cu"
+    ],
+    "expected_band_gap_min": null,
+    "expected_band_gap_max": null,
+    "expected_crystal_system": "Cubic",
+    "notes": "extended eval"
   }
 ]
